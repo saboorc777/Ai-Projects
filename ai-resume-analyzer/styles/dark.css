@@ -1,0 +1,536 @@
+/* ======================================
+   AI RESUME ANALYZER
+   PREMIUM DARK THEME
+====================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+html,
+body,
+[class*="css"] {
+
+    font-family: 'Inter', sans-serif;
+}
+
+/* ======================================
+   BACKGROUND
+====================================== */
+
+body {
+
+    background: #0f172a;
+}
+
+.stApp {
+
+    background:
+    linear-gradient(
+        135deg,
+        #020617,
+        #0f172a
+    );
+
+    color: white;
+}
+
+/* ======================================
+   REMOVE STREAMLIT HEADER
+====================================== */
+
+header[data-testid="stHeader"] {
+
+    visibility: hidden;
+    height: 0;
+}
+
+.block-container {
+
+    padding-top: 1rem !important;
+    padding-bottom: 2rem;
+    max-width: 1200px;
+}
+
+/* ======================================
+   SIDEBAR
+====================================== */
+
+section[data-testid="stSidebar"] {
+
+    background: #020617;
+    border-right: 1px solid #1e293b;
+}
+
+section[data-testid="stSidebar"] * {
+
+    color: white !important;
+}
+
+/* ======================================
+   HERO SECTION
+====================================== */
+
+.hero-section {
+    background:    linear-gradient(        135deg,        #111827,        #1e293b    );
+    border-radius: 28px;
+    padding: 55px;
+    text-align: center;
+    margin-bottom: 35px;
+    border: 1px solid #334155;
+    box-shadow:    0 15px 40px rgba(        0,        0,        0,        0.35    );
+    -webkit-border-radius: 28px;
+    -moz-border-radius: 28px;
+    -ms-border-radius: 28px;
+    -o-border-radius: 28px;
+}
+
+.hero-title {
+
+    font-size: 56px;
+
+    font-weight: 800;
+
+    color: white;
+
+    margin-bottom: 15px;
+}
+
+.hero-subtitle {
+
+    color: #94a3b8;
+
+    font-size: 18px;
+}
+
+/* ======================================
+   HEADINGS
+====================================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+
+    color: white !important;
+}
+
+/* ======================================
+   TEXT
+====================================== */
+
+label,
+p,
+span,
+div {
+
+    color: #e2e8f0;
+}
+
+/* ======================================
+   INPUTS
+====================================== */
+
+.stTextInput input {
+
+    height: 60px;
+
+    border-radius: 16px;
+
+    border: 1px solid #334155;
+
+    background: #111827 !important;
+
+    color: white !important;
+
+    font-size: 16px;
+}
+
+.stTextInput input:focus {
+
+    border: 2px solid #3b82f6 !important;
+
+    box-shadow:
+    0 0 0 4px rgba(
+        59,
+        130,
+        246,
+        0.15
+    );
+}
+
+/* ======================================
+   FILE UPLOADER
+====================================== */
+
+[data-testid="stFileUploader"] {
+
+    background: #111827;
+
+    border-radius: 24px;
+
+    padding: 25px;
+
+    border: 1px solid #334155;
+
+    box-shadow:
+    0 10px 25px rgba(
+        0,
+        0,
+        0,
+        0.35
+    );
+}
+
+[data-testid="stFileUploaderDropzone"] {
+
+    background: #0f172a !important;
+
+    border: 2px dashed #334155 !important;
+
+    border-radius: 18px;
+}
+
+[data-testid="stFileUploaderDropzone"] * {
+
+    color: rgb(247, 247, 250) !important;
+}
+
+
+/* ======================================
+   UPLOAD BUTTON FIX
+====================================== */
+
+[data-testid="stFileUploader"] button {
+
+    background: linear-gradient(
+        135deg,
+        #2563eb,
+        #3b82f6
+    ) !important;
+
+    color: white !important;
+
+    border: none !important;
+
+    border-radius: 12px !important;
+
+    font-weight: 600 !important;
+
+    transition: all 0.3s ease !important;
+
+    box-shadow:
+    0 8px 20px rgba(
+        37,
+        99,
+        235,
+        0.3
+    ) !important;
+}
+
+[data-testid="stFileUploader"] button:hover {
+    background: linear-gradient(        135deg,        #1d4ed8,        #2563eb    ) !important;
+    color: white !important;
+    transform: translateY(-2px);
+    box-shadow:    0 12px 25px rgba(        37,        99,        235,        0.4    ) !important;
+    -webkit-transform: translateY(-2px);
+    -moz-transform: translateY(-2px);
+    -ms-transform: translateY(-2px);
+    -o-transform: translateY(-2px);
+}
+
+/* ======================================
+   UPLOADED FILE CARD
+====================================== */
+
+[data-testid="stFileUploaderFile"] {
+
+    background:
+    linear-gradient(
+        135deg,
+        #2563eb,
+        #1d4ed8
+    ) !important;
+
+    border: none !important;
+
+    border-radius: 14px !important;
+
+    padding: 12px !important;
+}
+
+[data-testid="stFileUploaderFile"] * {
+
+    color: rgb(250, 248, 248) !important;
+}
+
+/* ======================================
+   BUTTONS
+====================================== */
+
+.stButton > button {
+
+    width: 100%;
+
+    height: 58px;
+
+    border: none;
+
+    border-radius: 16px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #2563eb,
+        #3b82f6
+    );
+
+    color: white;
+
+    font-weight: 700;
+
+    transition: .3s;
+
+    box-shadow:
+    0 10px 25px rgba(
+        37,
+        99,
+        235,
+        0.25
+    );
+}
+
+.stButton > button:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow:
+    0 15px 35px rgba(
+        37,
+        99,
+        235,
+        0.35
+    );
+}
+
+/* ======================================
+   METRIC CARDS
+====================================== */
+
+[data-testid="metric-container"] {
+
+    background: #111827;
+
+    border: 1px solid #334155;
+
+    border-radius: 20px;
+
+    padding: 20px;
+
+    box-shadow:
+    0 10px 25px rgba(
+        0,
+        0,
+        0,
+        0.25
+    );
+
+    transition: .3s;
+}
+
+[data-testid="metric-container"]:hover {
+
+    transform: translateY(-5px);
+}
+
+[data-testid="metric-container"] * {
+
+    color: white !important;
+}
+
+/* ======================================
+   ATS CARD
+====================================== */
+
+.ats-card {
+
+    background: #111827;
+
+    border-radius: 25px;
+
+    padding: 35px;
+
+    text-align: center;
+
+    border: 1px solid #334155;
+
+    margin-bottom: 25px;
+}
+
+.ats-score {
+
+    font-size: 64px;
+
+    font-weight: 800;
+
+    color: #60a5fa;
+}
+
+/* ======================================
+   SKILLS
+====================================== */
+
+.skill-badge {
+
+    display: inline-block;
+
+    background: #1e3a8a;
+
+    color: white;
+
+    padding: 10px 16px;
+
+    margin: 5px;
+
+    border-radius: 999px;
+
+    font-weight: 600;
+
+    transition: .3s;
+}
+
+.skill-badge:hover {
+
+    background: #2563eb;
+}
+
+/* ======================================
+   MISSING SKILLS
+====================================== */
+
+.missing-badge {
+
+    display: inline-block;
+
+    background: #7f1d1d;
+
+    color: white;
+
+    padding: 10px 16px;
+
+    margin: 5px;
+
+    border-radius: 999px;
+
+    font-weight: 600;
+}
+
+.missing-badge:hover {
+
+    background: #dc2626;
+}
+
+/* ======================================
+   ALERTS
+====================================== */
+
+.stSuccess,
+.stInfo,
+.stWarning {
+
+    border-radius: 16px;
+}
+
+/* ======================================
+   EXPANDER
+====================================== */
+
+.streamlit-expanderHeader {
+
+    background: #111827;
+
+    border-radius: 14px;
+
+    color: white !important;
+}
+
+/* ======================================
+   PROGRESS BAR
+====================================== */
+
+.stProgress > div > div > div {
+
+    background:
+    linear-gradient(
+        90deg,
+        #3b82f6,
+        #60a5fa
+    );
+}
+
+/* ======================================
+   FOOTER
+====================================== */
+
+footer {
+
+    visibility: hidden;
+}
+
+/* ======================================
+   SCROLLBAR
+====================================== */
+
+::-webkit-scrollbar {
+
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+
+    background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+
+    background: #334155;
+
+    border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+
+    background: #475569;
+}
+
+/* ======================================
+   ANIMATION
+====================================== */
+
+@keyframes fadeIn {
+
+    from {
+
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        -webkit-transform: translateY(0);
+        -moz-transform: translateY(0);
+        -ms-transform: translateY(0);
+        -o-transform: translateY(0);
+}
+}
+
+.block-container {
+
+    animation: fadeIn 0.6s ease;
+}
+
+
+
+
+

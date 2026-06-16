@@ -1,0 +1,427 @@
+
+/* ======================================
+   AI RESUME ANALYZER
+   PREMIUM LIGHT THEME
+====================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+html,
+body,
+[class*="css"] {
+
+    font-family: 'Inter', sans-serif;
+}
+
+/* ======================================
+   PAGE BACKGROUND
+====================================== */
+
+.stApp {
+
+    background: #f8fafc;
+}
+
+/* ======================================
+   REMOVE STREAMLIT DEFAULT SPACE
+====================================== */
+
+header[data-testid="stHeader"] {
+
+    visibility: hidden;
+    height: 0;
+}
+
+.block-container {
+
+    padding-top: 1rem !important;
+    padding-bottom: 2rem;
+    max-width: 1200px;
+}
+
+/* ======================================
+   SIDEBAR
+====================================== */
+
+section[data-testid="stSidebar"] {
+
+    background: #111827;
+
+    border-right: none;
+}
+
+section[data-testid="stSidebar"] * {
+
+    color: white !important;
+}
+
+section[data-testid="stSidebar"] h1 {
+
+    color: white !important;
+}
+
+/* ======================================
+   HERO SECTION
+====================================== */
+
+.hero-section {
+
+    background: white;
+
+    border-radius: 28px;
+
+    padding: 55px;
+
+    text-align: center;
+
+    margin-bottom: 35px;
+
+    box-shadow:
+    0 15px 40px rgba(
+        0,
+        0,
+        0,
+        0.08
+    );
+}
+
+.hero-title {
+
+    font-size: 56px;
+
+    font-weight: 800;
+
+    color: #111827;
+
+    margin-bottom: 15px;
+}
+
+.hero-subtitle {
+
+    font-size: 18px;
+
+    color: #6b7280;
+}
+
+/* ======================================
+   INPUTS
+====================================== */
+
+.stTextInput input {
+
+    height: 60px;
+
+    border-radius: 16px;
+
+    border: 1px solid #dbeafe;
+
+    background: white;
+
+    padding-left: 15px;
+
+    font-size: 16px;
+
+    box-shadow:
+    0 4px 12px rgba(
+        0,
+        0,
+        0,
+        0.03
+    );
+}
+
+.stTextInput input:focus {
+
+    border: 2px solid #2563eb;
+
+    box-shadow:
+    0 0 0 4px rgba(
+        37,
+        99,
+        235,
+        0.15
+    );
+}
+
+/* ======================================
+   FILE UPLOADER
+====================================== */
+
+[data-testid="stFileUploader"] {
+
+    background: white;
+
+    border: none;
+
+    border-radius: 24px;
+
+    padding: 25px;
+
+    box-shadow:
+    0 10px 30px rgba(
+        0,
+        0,
+        0,
+        0.06
+    );
+}
+
+/* ======================================
+   BUTTONS
+====================================== */
+
+.stButton > button {
+
+    width: 100%;
+
+    height: 58px;
+
+    border: none;
+
+    border-radius: 16px;
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    color: white;
+
+    background: #2563eb;
+
+    transition: all 0.3s ease;
+
+    box-shadow:
+    0 10px 25px rgba(
+        37,
+        99,
+        235,
+        0.25
+    );
+}
+
+.stButton > button:hover {
+
+    transform: translateY(-4px);
+
+    background: #1d4ed8;
+
+    box-shadow:
+    0 15px 30px rgba(
+        37,
+        99,
+        235,
+        0.35
+    );
+}
+
+/* ======================================
+   METRIC CARDS
+====================================== */
+
+[data-testid="metric-container"] {
+
+    background: white;
+
+    padding: 20px;
+
+    border-radius: 20px;
+
+    border: none;
+
+    box-shadow:
+    0 10px 25px rgba(
+        0,
+        0,
+        0,
+        0.07
+    );
+
+    transition: all .3s ease;
+}
+
+[data-testid="metric-container"]:hover {
+
+    transform: translateY(-5px);
+}
+
+/* ======================================
+   ATS CARD
+====================================== */
+
+.ats-card {
+
+    background: white;
+
+    padding: 35px;
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    box-shadow:
+    0 10px 30px rgba(
+        0,
+        0,
+        0,
+        0.08
+    );
+
+    margin-bottom: 25px;
+}
+
+.ats-score {
+
+    font-size: 64px;
+
+    font-weight: 800;
+
+    color: #2563eb;
+}
+
+/* ======================================
+   SKILLS
+====================================== */
+
+.skill-badge {
+
+    display: inline-block;
+
+    background: #eff6ff;
+
+    color: #2563eb;
+
+    padding: 10px 16px;
+
+    border-radius: 999px;
+
+    margin: 5px;
+
+    font-weight: 600;
+
+    border: 1px solid #bfdbfe;
+
+    transition: 0.3s;
+}
+
+.skill-badge:hover {
+
+    background: #2563eb;
+
+    color: white;
+}
+
+/* ======================================
+   MISSING SKILLS
+====================================== */
+
+.missing-badge {
+
+    display: inline-block;
+
+    background: #fef2f2;
+
+    color: #dc2626;
+
+    padding: 10px 16px;
+
+    border-radius: 999px;
+
+    margin: 5px;
+
+    font-weight: 600;
+
+    border: 1px solid #fecaca;
+
+    transition: 0.3s;
+}
+
+.missing-badge:hover {
+
+    background: #dc2626;
+
+    color: white;
+}
+
+/* ======================================
+   ALERTS
+====================================== */
+
+.stSuccess {
+
+    border-radius: 16px;
+}
+
+.stInfo {
+
+    border-radius: 16px;
+}
+
+.stWarning {
+
+    border-radius: 16px;
+}
+
+/* ======================================
+   EXPANDER
+====================================== */
+
+.streamlit-expanderHeader {
+
+    background: white;
+
+    border-radius: 14px;
+
+    font-weight: 600;
+}
+
+/* ======================================
+   PROGRESS BAR
+====================================== */
+
+.stProgress > div > div > div {
+
+    background:
+    linear-gradient(
+        90deg,
+        #2563eb,
+        #60a5fa
+    );
+}
+
+/* ======================================
+   FOOTER
+====================================== */
+
+footer {
+
+    visibility: hidden;
+}
+
+/* ======================================
+   ANIMATION
+====================================== */
+
+@keyframes fadeIn {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+        translateY(15px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+        translateY(0);
+    }
+}
+
+.block-container {
+
+    animation:
+    fadeIn 0.6s ease;
+}
